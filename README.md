@@ -8,8 +8,8 @@ This repository holds release files only. The app's source is kept elsewhere, an
 
 ---
 
-# إصدارات وكيل Whity
+# إصدارات مساعد Whity
 
-ملفات التثبيت والتحديثات الموقّعة لوكيل Whity، تطبيق Whity لسطح المكتب. نزّل الملف المناسب لجهازك من [أحدث إصدار](https://github.com/whity-org/whity-desktop-releases/releases/latest)، واقرأ [ملاحظات التثبيت](INSTALL.md) أولاً.
+ملفات التثبيت والتحديثات الموقّعة لمساعد Whity، تطبيق Whity لسطح المكتب. نزّل الملف المناسب لجهازك من [أحدث إصدار](https://github.com/whity-org/whity-desktop-releases/releases/latest)، واقرأ [ملاحظات التثبيت](INSTALL.md) أولاً.
 
 كل تحديث موقّع بمفتاح إصدار Whity، ويرفض التطبيق أي تحديث غير موقّع. يسرد الملف `SHA256SUMS.txt` في كل إصدار بصمة كل ملف.
