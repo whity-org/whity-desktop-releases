@@ -1,6 +1,6 @@
 # Installing Whity Agent
 
-[العربية](#تثبيت-وكيل-whity)
+[العربية](#تثبيت-مساعد-whity)
 
 Download the file for your computer from the [latest release](https://github.com/whity-org/whity-desktop-releases/releases/latest).
 
@@ -71,7 +71,7 @@ Whity Agent looks for updates when it opens and once a day, and downloads them i
 
 <div dir="rtl">
 
-# تثبيت وكيل Whity
+# تثبيت مساعد Whity
 
 نزّل الملف المناسب لجهازك من [أحدث إصدار](https://github.com/whity-org/whity-desktop-releases/releases/latest).
 
@@ -83,7 +83,7 @@ Whity Agent looks for updates when it opens and once a day, and downloads them i
 
 ## لماذا يحذّرك جهازك
 
-وكيل Whity مجاني ومفتوح المصدر، ولم تُوقَّع ملفات تثبيته بشهادة مدفوعة بعد. لذلك يحذّرك Windows وmacOS في المرة الأولى. أما التحديثات بعد ذلك فموقّعة منا، ويتحقق التطبيق من كل تحديث قبل تثبيته.
+مساعد Whity مجاني ومفتوح المصدر، ولم تُوقَّع ملفات تثبيته بشهادة مدفوعة بعد. لذلك يحذّرك Windows وmacOS في المرة الأولى. أما التحديثات بعد ذلك فموقّعة منا، ويتحقق التطبيق من كل تحديث قبل تثبيته.
 
 ### Windows
 
@@ -97,10 +97,10 @@ Whity Agent looks for updates when it opens and once a day, and downloads them i
 
 إذا ظهرت رسالة بأن التطبيق "can't be opened" أو "cannot be verified":
 
-1. افتح ملف القرص واسحب وكيل Whity إلى Applications.
+1. افتح ملف القرص واسحب مساعد Whity إلى Applications.
 2. حاول فتحه مرة واحدة، ثم أغلق الرسالة.
 3. افتح **System Settings** (إعدادات النظام)، ثم **Privacy & Security** (الخصوصية والأمان).
-4. مرّر إلى الأسفل واختر **Open Anyway** (الفتح على أي حال) بجانب وكيل Whity، ثم أكّد.
+4. مرّر إلى الأسفل واختر **Open Anyway** (الفتح على أي حال) بجانب مساعد Whity، ثم أكّد.
 
 ### Linux
 
@@ -114,7 +114,7 @@ chmod +x Whity*.AppImage
 
 </div>
 
-يُحفظ تسجيل دخولك في Secret Service ‏(GNOME Keyring أو KWallet). من دونه يعمل وكيل Whity، لكنك تسجّل الدخول من جديد في كل مرة تفتحه.
+يُحفظ تسجيل دخولك في Secret Service ‏(GNOME Keyring أو KWallet). من دونه يعمل مساعد Whity، لكنك تسجّل الدخول من جديد في كل مرة تفتحه.
 
 ## تحقق من الملف الذي نزّلته
 
@@ -152,6 +152,6 @@ sha256sum -c SHA256SUMS.txt --ignore-missing
 
 ## التحديثات
 
-يبحث وكيل Whity عن التحديثات عند فتحه ومرة كل يوم، وينزّلها في الخلفية. ويخبرك عندما يصبح التحديث جاهزًا، ولا يعيد التشغيل إلا حين تختار ذلك. ولا يُثبَّت أي تحديث لا يحمل توقيعنا.
+يبحث مساعد Whity عن التحديثات عند فتحه ومرة كل يوم، وينزّلها في الخلفية. ويخبرك عندما يصبح التحديث جاهزًا، ولا يعيد التشغيل إلا حين تختار ذلك. ولا يُثبَّت أي تحديث لا يحمل توقيعنا.
 
 </div>
